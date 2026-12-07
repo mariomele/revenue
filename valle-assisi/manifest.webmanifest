@@ -1,0 +1,29 @@
+{
+ "name": "Valle di Assisi · Revenue",
+ "short_name": "Valle Revenue",
+ "description": "Cruscotto revenue riservato: Valle di Assisi",
+ "lang": "it",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1d3f2a",
+ "theme_color": "#1d3f2a",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
