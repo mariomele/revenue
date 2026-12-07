@@ -1,5 +1,5 @@
-// versione a2cb5b4fbb: cambia a ogni pubblicazione, così l'app scarica la pagina nuova
-const K='cetus-a2cb5b4fbb',CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'];
+// versione 5cc84f7cd7: cambia a ogni pubblicazione, così l'app scarica la pagina nuova
+const K='cetus-5cc84f7cd7',CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(K).then(c=>c.addAll(CORE)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==K).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;
