@@ -1,5 +1,5 @@
-// versione 23f3b36016: cambia a ogni pubblicazione, così l'app scarica la pagina nuova
-const K='valle-assisi-23f3b36016',CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'];
+// versione 5630e28819: cambia a ogni pubblicazione, così l'app scarica la pagina nuova
+const K='valle-assisi-5630e28819',CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(K).then(c=>c.addAll(CORE)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==K).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;
